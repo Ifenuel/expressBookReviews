@@ -1,0 +1,9 @@
+$ curl -s -b /tmp/cookies.txt -X PUT "http://localhost:5000/customer/auth/review/1?review=Excellent%20book%2C%20a%20classic%20of%20African%20literature" | python3 -m json.tool
+
+{
+    "message": "The review for the book with ISBN 1 has been added/updated",
+    "reviews": {
+        "coursera_user": "Excellent book, a classic of African literature"
+    }
+}
+
