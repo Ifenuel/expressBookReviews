@@ -31,10 +31,10 @@ public_users.get('/isbn/:isbn', function (req, res) {
   const isbn = req.params.isbn;
 
   if (!books[isbn]) {
-    return res.status(404).json({ message: "Book not found" });
+    return res.status(404).json({ message: "Unable to find the book" });
   }
 
-  return res.status(200).json(books[isbn]);
+  return res.status(200).json({ [isbn]: books[isbn] });
 });
 
 // Get book details based on author

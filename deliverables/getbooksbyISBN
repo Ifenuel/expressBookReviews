@@ -1,8 +1,10 @@
 $ curl -s http://localhost:5000/isbn/1 | python3 -m json.tool
 
 {
-    "author": "Chinua Achebe",
-    "title": "Things Fall Apart",
-    "reviews": {}
+    "1": {
+        "author": "Chinua Achebe",
+        "title": "Things Fall Apart",
+        "reviews": {}
+    }
 }
 
