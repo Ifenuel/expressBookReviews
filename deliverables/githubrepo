@@ -1,0 +1,13 @@
+$ curl -s https://api.github.com/repos/Ifenuel/expressBookReviews | jq '{full_name, fork, private, html_url, parent: {full_name: .parent.full_name, fork: .parent.fork, html_url: .parent.html_url}}'
+
+{
+  "full_name": "Ifenuel/expressBookReviews",
+  "fork": true,
+  "private": false,
+  "html_url": "https://github.com/Ifenuel/expressBookReviews",
+  "parent": {
+    "full_name": "ibm-developer-skills-network/expressBookReviews",
+    "fork": false,
+    "html_url": "https://github.com/ibm-developer-skills-network/expressBookReviews"
+  }
+}
